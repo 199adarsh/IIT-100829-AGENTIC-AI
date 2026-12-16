@@ -2,7 +2,10 @@
 __pycache__/
 *.py[codz]
 *$py.class
+./.idea
+/.idea
 
+.env
 # C extensions
 *.so
 
@@ -31,7 +34,7 @@ MANIFEST
 #   before PyInstaller builds the exe, so as to inject date/other infos into it.
 *.manifest
 *.spec
-
+.idea
 # Installer logs
 pip-log.txt
 pip-delete-this-directory.txt
@@ -221,3 +224,7 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+/.idea/
+.idea/.gitignore
+.idea/agentic_ai.iml
+
