@@ -4,10 +4,14 @@ __pycache__/
 *$py.class
 ./.idea
 /.idea
-
+.vscode
+/.vscode
+./.vscode
 .env
 # C extensions
 *.so
+
+.vscode
 
 # Distribution / packaging
 .Python
@@ -207,7 +211,7 @@ cython_debug/
 #   can be found at https://github.com/github/gitignore/blob/main/Global/VisualStudioCode.gitignore
 #   and can be added to the global gitignore or merged into this file. However, if you prefer, you
 #   could uncomment the following to ignore the entire vscode folder
-# .vscode/
+.vscode/
 # Temporary file for partial code execution
 tempCodeRunnerFile.py
 
@@ -227,4 +231,8 @@ __marimo__/
 /.idea/
 .idea/.gitignore
 .idea/agentic_ai.iml
+
+# ChromaDB vector store files
+*.sqlite3
+*.bin
 
