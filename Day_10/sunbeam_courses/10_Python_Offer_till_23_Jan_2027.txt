@@ -1,0 +1,24 @@
+{
+    "id": "69dd18fc63f6f78345d0f1c1",
+    "course_name": "Python(Offer till 23 Jan 2027)",
+    "category_name": "SunBeam Certified Courses",
+    "course_desc": "A 50-hour Python Development course covering fundamentals to backend development and ML foundations, suitable for anyone with any programming background.",
+    "course_details": "A comprehensive Python Development course that covers Python from basics to advanced topics including OOP, data handling for ML (NumPy, Pandas), and backend development with Flask/FastAPI. The course establishes groundwork for Machine Learning and Data Science pursuits. Live hands-on instruction with module-end quizzes and Q&A sessions integrated. Who should join this Course? Aspiring Software Engineers Backend Developers Working Professionals Upgrading Their Skillset Future Data Scientists, ML and Data Engineers Future IOT Developers Full-Stack Aspirants Students and Fresh Graduates Technical Interview Candidates 🎉Offer: ₹. 9100 ₹7979/- (Valid till 23 Jan 2027)",
+    "course_duration_hrs": 50,
+    "course_prerequisites": [
+        "Any programming language background"
+    ],
+    "course_outcomes": [
+        "Core & Advanced Python programming",
+        "Python Modular Programming Approach",
+        "Exception Handling and Debugging",
+        "File Handling",
+        "Python standard Libraries",
+        "Object-Oriented Programming",
+        "Data handling in Machine Learning",
+        "Backend development foundation",
+        "Python database connectivity"
+    ],
+    "course_active": true,
+    "course_featured": true
+}

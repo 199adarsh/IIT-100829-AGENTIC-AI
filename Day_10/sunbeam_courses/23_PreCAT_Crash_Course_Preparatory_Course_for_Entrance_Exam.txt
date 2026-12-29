@@ -1,0 +1,14 @@
+{
+    "id": "69f9b8f26236cefe8df2b5f5",
+    "course_name": "PreCAT Crash Course(Preparatory Course for Entrance Exam)",
+    "category_name": "Entrance Preparatory Courses",
+    "course_desc": "",
+    "course_details": "Pre-CAT Crash Course is of 80 hrs batch",
+    "course_duration_hrs": 80,
+    "course_prerequisites": [
+        "Computer Fundamentals ... Students who are eligible for Full-time PGCP Courses offered by CDAC(e.g., B.E., B.Tech, MCA, M.Sc. Computer Science graduates)"
+    ],
+    "course_outcomes": [],
+    "course_active": true,
+    "course_featured": false
+}

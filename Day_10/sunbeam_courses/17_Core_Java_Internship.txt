@@ -1,0 +1,23 @@
+{
+    "id": "69dd18fc63f6f78345d0f1fa",
+    "course_name": "Core Java Internship",
+    "category_name": "Internship Programs",
+    "course_desc": "Internship building desktop applications with GUI using Java, Collections, File I/O at Hinjawadi, Market Yard, and Karad campuses.",
+    "course_details": "A Java internship program focused on developing desktop GUI applications. Students strengthen their Java skills by building real applications using Java Collections, File I/O, and GUI programming frameworks. Available at three campuses: Hinjawadi, Market Yard (Pune), and Karad.",
+    "course_duration_hrs": 1,
+    "course_prerequisites": [
+        "Basic Java knowledge"
+    ],
+    "course_outcomes": [
+        "Desktop GUI application development",
+        "Available at 3 campus locations",
+        "Hands-on project experience",
+        "Completion certificate and evaluation report",
+        "Java Developer (entry level)",
+        "Desktop Application Developer"
+    ],
+    "course_active": true,
+    "course_featured": false
+}
+
+Note: API duration unit is months, not hours.

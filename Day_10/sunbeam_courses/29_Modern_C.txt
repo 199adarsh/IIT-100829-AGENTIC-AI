@@ -1,0 +1,21 @@
+{
+    "id": "6a5f32e8051f7b0302d08dd7",
+    "course_name": "Modern C++",
+    "category_name": "SunBeam Certified Courses",
+    "course_desc": "Learn Modern C++ from C++11 to C++23 with hands-on examples. This course covers modern language features, OOP, move semantics, templates, lambdas, smart pointers, STL, concurrency, filesystem, coroutines, and modules to help you write efficient, clean, and industry-standard C++ code.",
+    "course_details": "Trainer: Nilesh Ghule. Start Date : 21 October 2026 to 10 December 2026 (Diwali break 05 Nov to 15 Nov) Course Duration: 60+ Hours - 6 Weeks (Mon-Fri) Time: 8:00 PM to 10:00 PM Recordings available till 10-Feb-2027 Fees & Offers Fees: Rs. 12,900/- Modern C++ (C++11– C++23) Master modern C++ from C++11 to C++23 through a practical, industry-focused curriculum. This course covers the latest language features, object-oriented programming enhancements, move semantics, templates, lambda expressions, smart pointers, the Standard Template Library (STL), concurrency, filesystem programming, coroutines, and modules. Learn how to write clean, efficient, and high-performance C++ code using modern best practices and real-world examples. Whether you're an experienced C++ developer looking to upgrade your skills or a programmer preparing for technical interviews and modern software development, this course will help you build a strong foundation in contemporary C++ programming and industry-standard coding techniques.",
+    "course_duration_hrs": 60,
+    "course_prerequisites": [
+        "Traditional C++ (C++98)",
+        "https://sunbeaminfo.in/courses/c"
+    ],
+    "course_outcomes": [
+        "Master Modern C++ development practices.",
+        "Learn industry-relevant C++11/14/17/20/23 features.",
+        "Write safer, cleaner and more efficient C++ code.",
+        "Improve STL, template and concurrency skills.",
+        "Prepare for modern C++ interviews."
+    ],
+    "course_active": true,
+    "course_featured": true
+}

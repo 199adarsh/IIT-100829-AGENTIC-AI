@@ -1,0 +1,19 @@
+{
+    "id": "69dd18fc63f6f78345d0f1ed",
+    "course_name": "Aptitude(Offer till 2 Feb 2027)",
+    "category_name": "SunBeam Certified Courses",
+    "course_desc": "A 30-hour aptitude preparation course covering quantitative skills, reasoning, and English for competitive exams and campus placements.",
+    "course_details": "A focused aptitude course designed for students and fresher professionals preparing for competitive exams and campus placements. Covers English grammar and comprehension, logical reasoning, and quantitative aptitude including number theory, algebra, probability, permutations/combinations, and more. Includes a test series for practice and evaluation. 🎉Offer: ₹. 4444 ₹.3838/- (Valid till 2 Feb 2027)",
+    "course_duration_hrs": 30,
+    "course_prerequisites": [
+        "Students and freshers preparing for competitive exams or campus placements"
+    ],
+    "course_outcomes": [
+        "Test series included for practice",
+        "Covers all major aptitude exam categories",
+        "Preparation for campus placement aptitude tests",
+        "Competitive examination preparation (C-CAT, GATE, TCS, Infosys, Wipro placement tests)"
+    ],
+    "course_active": true,
+    "course_featured": true
+}

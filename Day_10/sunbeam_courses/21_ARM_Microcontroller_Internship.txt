@@ -1,0 +1,24 @@
+{
+    "id": "69dd18fc63f6f78345d0f20c",
+    "course_name": "ARM Microcontroller Internship",
+    "category_name": "Internship Programs",
+    "course_desc": "Internship developing embedded firmware for ARM Cortex-M microcontrollers with communication protocols at Hinjawadi campus.",
+    "course_details": "An embedded systems internship focused on ARM Cortex-M microcontroller programming. Students develop firmware, work with communication protocols, and build embedded projects. Available at Hinjawadi campus.",
+    "course_duration_hrs": 1,
+    "course_prerequisites": [
+        "C programming and basic electronics knowledge"
+    ],
+    "course_outcomes": [
+        "ARM Cortex-M programming",
+        "Communication protocols",
+        "Location: Hinjawadi, Pune",
+        "Embedded systems project",
+        "Embedded Systems Engineer",
+        "Firmware Developer",
+        "IoT Developer"
+    ],
+    "course_active": true,
+    "course_featured": false
+}
+
+Note: API duration unit is months, not hours.

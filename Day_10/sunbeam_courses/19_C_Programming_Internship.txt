@@ -1,0 +1,21 @@
+{
+    "id": "69dd18fc63f6f78345d0f206",
+    "course_name": "C Programming Internship",
+    "category_name": "Internship Programs",
+    "course_desc": "Internship building system applications with GUI using C, structs, File I/O at Hinjawadi and Market Yard campuses.",
+    "course_details": "A C programming internship focused on developing system applications with graphical user interfaces. Students work with advanced C concepts including structs, File I/O, and GUI programming. Available at Hinjawadi and Market Yard campuses.",
+    "course_duration_hrs": 1,
+    "course_prerequisites": [
+        "Basic C programming knowledge",
+        null
+    ],
+    "course_outcomes": [
+        "structs and File IO revision",
+        "Sorting & Searching algorithms",
+        "Application Development"
+    ],
+    "course_active": true,
+    "course_featured": false
+}
+
+Note: API duration unit is months, not hours.

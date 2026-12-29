@@ -1,0 +1,22 @@
+{
+    "id": "69dd18fc63f6f78345d0f209",
+    "course_name": "Cybersecurity Internship",
+    "category_name": "Internship Programs",
+    "course_desc": "Internship building secure IT infrastructure covering network services, firewalls, certificates, and intrusion detection at Hinjawadi campus.",
+    "course_details": "A cybersecurity internship where students set up and secure IT infrastructure using industry-standard tools and techniques. Covers network services, firewalls, digital certificates, and intrusion detection systems. Available at Hinjawadi campus.",
+    "course_duration_hrs": 1,
+    "course_prerequisites": [
+        "Networking and Linux basics"
+    ],
+    "course_outcomes": [
+        "Hands-on security infrastructure setup",
+        "Industry-relevant practical skills",
+        "Cybersecurity Analyst",
+        "Network Security Engineer",
+        "Security Operations Center (SOC) Analyst"
+    ],
+    "course_active": true,
+    "course_featured": false
+}
+
+Note: API duration unit is months, not hours.

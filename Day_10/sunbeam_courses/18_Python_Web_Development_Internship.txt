@@ -1,0 +1,24 @@
+{
+    "id": "69dd18fc63f6f78345d0f1fd",
+    "course_name": "Python Web Development Internship",
+    "category_name": "Internship Programs",
+    "course_desc": "Internship building Flask-based web applications with REST services and database connectivity at Hinjawadi campus.",
+    "course_details": "A Python web development internship where students build web applications using Flask, connect to databases, and build REST services. Uses Python, Flask, database connectivity, and REST service patterns. Available at Hinjawadi campus.",
+    "course_duration_hrs": 1,
+    "course_prerequisites": [
+        "Python, HTML, JavaScript, CSS, and basic SQL knowledge"
+    ],
+    "course_outcomes": [
+        "Flask-based web application development",
+        "REST service implementation",
+        "Database connectivity",
+        "Location: Hinjawadi, Pune",
+        "Python Web Developer",
+        "Backend Developer",
+        "Flask Developer"
+    ],
+    "course_active": true,
+    "course_featured": false
+}
+
+Note: API duration unit is months, not hours.

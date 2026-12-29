@@ -1,0 +1,29 @@
+{
+    "id": "69e1ffba867bcec800c69aee",
+    "course_name": "PreCAT-(Section A + B)",
+    "category_name": "Entrance Preparatory Courses",
+    "course_desc": "A comprehensive preparatory program designed for students eligible for postgraduate certificate program offered by CDAC , covering foundational and advanced computer science concepts.",
+    "course_details": "A comprehensive preparatory program designed for students eligible for full-time postgraduate courses. Covers general aptitude (quantitative, reasoning, English), computer fundamentals, C programming, data structures, C++ object-oriented concepts, operating systems, networking, big data basics, AI introduction, computer architecture, digital electronics, and microprocessor fundamentals. Prepares students for C-DAC and similar entrance examinations.",
+    "course_duration_hrs": 200,
+    "course_prerequisites": [
+        "Computer Fundamentals ... Students who are eligible for Full-time PGCP Courses offered by CDAC(e.g., B.E., B.Tech, MCA, M.Sc. Computer Science graduates)"
+    ],
+    "course_outcomes": [
+        "All C-CAT entrance exam topics",
+        "frequently asked topics",
+        "Learn shortcut techniques & smart tricks for Quantitative Aptitude",
+        "tricks to improve speed + accuracy to solve more questions in less time",
+        "reasoning, puzzles, and analytical thinking",
+        "a structured approach to crack complex problems easily",
+        "C-CAT level questions & mock tests",
+        "actual exam pattern and difficulty level",
+        "vocabulary, grammar & comprehension skills",
+        "fundamentals in C Programming & Data Structures",
+        "Understand Operating Systems, Networking & OOP concepts",
+        "being an fresher how to prepare for both exam + industry technical interviews",
+        "Introduction to Big Data & Artificial Intelligence concepts",
+        "latest technology trends"
+    ],
+    "course_active": true,
+    "course_featured": true
+}

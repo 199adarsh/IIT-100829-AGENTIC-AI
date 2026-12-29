@@ -1,0 +1,18 @@
+{
+    "id": "69e2194b867bcec800c6a646",
+    "course_name": "Internet of Things Internship",
+    "category_name": "Internship Programs",
+    "course_desc": "IoT Application Development using Embedded devices and Cloud services",
+    "course_details": "IoT Application Development using Embedded devices and Cloud services",
+    "course_duration_hrs": 1,
+    "course_prerequisites": [
+        "C Programming: Basic syntax, data types, control structures, functions, pointers, arrays, and structures •Basic Electronics: Understanding of voltage, current, resistance, basic circuit design, digital logic, and sensor fundamentals"
+    ],
+    "course_outcomes": [
+        "Participants will be able to design, develop, and deploy complete IoT applications integrating embedded devices with backend application, deploy on cloud, and work effectively in collaborative development environments."
+    ],
+    "course_active": true,
+    "course_featured": false
+}
+
+Note: API duration unit is months, not hours.

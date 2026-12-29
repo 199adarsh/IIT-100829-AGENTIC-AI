@@ -1,0 +1,24 @@
+{
+    "id": "69dd18fc63f6f78345d0f1ca",
+    "course_name": "Data Structures and Algorithms Using CPP (Offer till 26 Jan 2027)",
+    "category_name": "SunBeam Certified Courses",
+    "course_desc": "A 60-hour DSA course using Java with live coding, covering linked lists, trees, graphs, sorting algorithms, and interview preparation.",
+    "course_details": "A comprehensive Data Structures and Algorithms course using CPP that prepares students and professionals for technical interviews and competitive programming. Features live coding sessions with instructors and line-by-line CPP implementations, supplemented by Java and Python code samples. Covers foundational to advanced data structures and algorithms with complexity analysis throughout. Who should join this Course? Engineering Students Preparing for Placements Fresh Graduates Seeking Software Development Roles Competitive Programming Enthusiasts Developers Looking to Strengthen Problem-Solving Skills Candidates Preparing for Technical Interviews Aspiring Software Engineers and Backend Developers Professionals Revisiting Core Computer Science Concepts 🎉Offer: ₹. 7979 ₹6996 (Valid till 26 Jan 2027)",
+    "course_duration_hrs": 60,
+    "course_prerequisites": [
+        "Java programming knowledge including classes, objects, generics, and Java collections (ArrayList)"
+    ],
+    "course_outcomes": [
+        "Time and Space Complexity Analysis",
+        "Algorithm Design Techniques",
+        "Searching And Sorting Algorithms",
+        "Recursion",
+        "Hashing Techniques",
+        "Stack, Queue and Linked List",
+        "Tree, Graph and Heap",
+        "Problem Solving Techniques",
+        "Competitive and Interview Questions"
+    ],
+    "course_active": true,
+    "course_featured": true
+}

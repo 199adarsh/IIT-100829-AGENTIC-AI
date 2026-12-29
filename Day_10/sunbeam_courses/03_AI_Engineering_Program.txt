@@ -1,0 +1,14 @@
+{
+    "id": "69e25305867bcec800c6ab4c",
+    "course_name": "AI Engineering Program",
+    "category_name": "SunBeam Certified Courses",
+    "course_desc": "",
+    "course_details": "Join Amit Kulkarni, an industry expert and certified AI specialist, as he walks you through the Mastering GenAI course at Sunbeam Pune. This program is designed to help you understand, build, and innovate with AI-powered solutions",
+    "course_duration_hrs": 100,
+    "course_prerequisites": [
+        "Beginners with basic python knowledge"
+    ],
+    "course_outcomes": [],
+    "course_active": true,
+    "course_featured": false
+}
