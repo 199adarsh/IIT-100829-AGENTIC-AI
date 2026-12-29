@@ -1,0 +1,20 @@
+# Day 02 Assignments
+
+## Questions
+
+### Q1
+Fetch posts data from JSONPlaceholder API and save to a file. Refer the slides.
+
+### Q2
+Create a weather app that takes city input and displays forecast.
+
+### Q3
+Load `emp_hdr.csv` as dataframe. Do following operations using `pandasql`:
+- A. Display emps with sal between 1500 and 2000 in descending order of salary.
+- B. Display all emps in sorted order of deptno in asc, job in asc, and sal in desc order.
+- C. Display jobwise number of employees, total salary, average salary, maximum salary, and minimum salary.
+
+## Solutions
+- `Assignment_01.py` — Q1 (fetches from `https://jsonplaceholder.typicode.com/posts` and writes `posts.json`)
+- `Assignment_02.py` — Q2 (requires `OPENWEATHER_API_KEY` in `.env` or environment)
+- `Assignment_03.py` (uses `emp_hdr.csv`) — Q3
