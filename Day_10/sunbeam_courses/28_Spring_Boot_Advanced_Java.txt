@@ -1,0 +1,21 @@
+{
+    "id": "6a42713de7dc3fbf863f104b",
+    "course_name": "Spring Boot (Advanced Java)",
+    "category_name": "SunBeam Certified Courses",
+    "course_desc": "Master Spring Boot by building modern, enterprise-grade Java applications from the ground up. Learn Spring Core, REST APIs, JPA, Security, Testing, Docker, AWS deployment, GraphQL Essentials, and the latest Spring AI capabilities through hands-on coding sessions and a real-world capstone project. Designed to help developers build strong fundamentals and become industry-ready.",
+    "course_details": "Trainer: Nilesh Ghule. Schedule Course Duration: 100+ Hours - 12 Weeks (Sat-Sun) Time: 8:00 AM to 12:00 PM Date: Sat, 25-July-2026 To 17 -Oct-2026 Course Highlights Instructor-led Online course Live coding demos Capstone project Recordings available till 31-Dec-2026 Introduce Spring AI Deploy with Docker & AWS Build Solid Foundations Interview Questions Preparations Tools Java 21 STS 4.x Maven MySQL Postman Docker (on WSL/VM/Linux) What You Will Learn? Spring Framework Fundamentals Dependency Injection & IoC Spring Boot Development REST API Development Validation & Exception Handling Spring Data JPA Spring Security & JWT API Testing with MockMvc Generative AI with Spring AI RAG & Tool Calling Concepts Docker Containerization AWS EC2 Deployment GraphQL Essentials Who Should Join This Course? Java Developers Software Engineers Full-Stack Developers Backend Developers Working Professionals Engineering Students Fresh Graduates Career Transitioners Developers Preparing for Interviews Anyone Looking to Learn Spring Boot from Scratch",
+    "course_duration_hrs": 12,
+    "course_prerequisites": [
+        "Java OOP",
+        "Collections Framework",
+        "Exception Handling",
+        "JDBC",
+        "RDBMS",
+        "Maven Basics"
+    ],
+    "course_outcomes": [],
+    "course_active": true,
+    "course_featured": true
+}
+
+Note: API duration unit is weeks, not hours.

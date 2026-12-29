@@ -1,0 +1,26 @@
+{
+    "id": "69dd18fc63f6f78345d0f1d7",
+    "course_name": "AI Engineering Program | Deep Learning & Generative AI (Part II)",
+    "category_name": "SunBeam Certified Courses",
+    "course_desc": "A comprehensive GenAI course for beginners with basic Python knowledge, covering statistics, ML, deep learning, LLMs, RAG, and fine-tuning.",
+    "course_details": "Covers advanced AI (deep learning, LLMs, RAG, LLM fine-tuning). Designed for beginners with basic Python knowledge and taught by industry expert Amit Kulkarni. Provides a 'perfect balance of theory and practice' enabling participants to develop practical AI implementation skills.",
+    "course_duration_hrs": 50,
+    "course_prerequisites": [
+        "Basic Python knowledge"
+    ],
+    "course_outcomes": [
+        "Two-part structure: AI Basics (~30 hrs) + AI Advanced (~30 hrs)",
+        "Taught by industry expert and certified AI specialist Amit Kulkarni",
+        "Covers cutting-edge topics: RAG, Agentic RAG, LLM fine-tuning",
+        "Strong balance of theory and practical implementation",
+        "Suitable for complete beginners with basic Python",
+        "AI/ML Engineer",
+        "Generative AI Developer",
+        "NLP Engineer",
+        "LLM Specialist",
+        "Data Scientist",
+        "AI Research Engineer"
+    ],
+    "course_active": true,
+    "course_featured": false
+}

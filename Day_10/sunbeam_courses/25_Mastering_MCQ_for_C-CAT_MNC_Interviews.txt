@@ -1,0 +1,25 @@
+{
+    "id": "6a0ac13fe8db6d68c75f2e27",
+    "course_name": "Mastering MCQ for C-CAT & MNC Interviews",
+    "category_name": "Entrance Preparatory Courses",
+    "course_desc": "A 30-hour intensive MCQ-based preparation program for C-DAC CAT, focused on solving exam-level questions with detailed explanations to boost accuracy, speed, and conceptual clarity.",
+    "course_details": "This 30-hour C-DAC CAT Preparation Program is specially designed to help students excel through extensive MCQ practice with in-depth explanations. Instead of traditional theory sessions, this course focuses entirely on question-solving, enabling students to understand concepts through real exam-level problems. The program covers all major sections of the C-DAC CAT syllabus, including Quantitative Aptitude, Logical Reasoning, English, Computer Fundamentals, C Programming, Data Structures, Operating Systems, Networking, OOP, Digital Electronics, and more . Each session is structured to: Solve a variety of MCQs from basic to advanced level Provide step-by-step explanations and shortcut techniques Highlight important patterns and frequently asked questions Improve time management and problem-solving speed This practice-driven approach ensures students develop strong exam temperament, accuracy, and confidence, making them fully prepared to tackle the C-CAT effectively.",
+    "course_duration_hrs": 30,
+    "course_prerequisites": [
+        "Revision-Oriented Mindset: This program is ideal for students who want to revise concepts through intensive MCQ practice, not for beginners.",
+        "Basic Conceptual Clarity: Familiarity with subjects like Aptitude, Reasoning, Programming, and Core Computer Science topics is expected.",
+        "Willingness for Fast-Paced Practice: Since the course focuses only on MCQs with explanations, students should be comfortable with quick revision and problem-solving sessions."
+    ],
+    "course_outcomes": [
+        "Improved Problem-Solving Speed Students will be able to solve MCQs faster using shortcut techniques and pattern recognition. ✅",
+        "Strong Concept Clarity through Practice Understanding of core concepts will be enhanced through detailed explanation of each question.",
+        "Higher Accuracy in Exams Regular MCQ practice reduces errors and improves answer precision",
+        "Familiarity with Exam Pattern Students will gain confidence by practicing C-CAT level questions across all sections.",
+        "Better Time Management Skills Ability to attempt more questions within limited time during the actual exam.",
+        "Identification of Weak Areas Continuous practice helps students recognize and improve their weak topics.",
+        "Enhanced Analytical Thinking Exposure to diverse problem types strengthens logical and analytical skills.",
+        "Exam Readiness & Confidence Boost Students will feel fully prepared and confident to attempt the C-DAC CAT exam effectively."
+    ],
+    "course_active": true,
+    "course_featured": false
+}

@@ -1,0 +1,25 @@
+{
+    "id": "69dd18fc63f6f78345d0f1f7",
+    "course_name": "Machine Learning Internship(Data Science)",
+    "category_name": "Internship Programs",
+    "course_desc": "Internship exploring and visualizing data and building ML models using Python, advanced ML techniques, Power BI, and Flask at Hinjawadi campus.",
+    "course_details": "A project-based Machine Learning internship where students explore and visualize data, build and evaluate ML models, and deploy them using Flask. Uses advanced Python, ML models, Power BI for visualization, and Flask for deployment. Available in multiple durations at Hinjawadi.",
+    "course_duration_hrs": 1,
+    "course_prerequisites": [
+        "Python knowledge"
+    ],
+    "course_outcomes": [
+        "Real ML project development",
+        "Data visualization with Power BI",
+        "Model deployment with Flask",
+        "Location: Hinjawadi, Pune",
+        "Completion certificate and evaluation report",
+        "ML Engineer (entry level)",
+        "Data Analyst",
+        "Data Science Associate"
+    ],
+    "course_active": true,
+    "course_featured": true
+}
+
+Note: API duration unit is months, not hours.

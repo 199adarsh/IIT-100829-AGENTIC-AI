@@ -1,0 +1,23 @@
+{
+    "id": "6a155e5be7dc3fbf863541a9",
+    "course_name": "Agentic AI Engineering Bootcamp: Build Real-World Autonomous AI Systems - Part - III",
+    "category_name": "SunBeam Certified Courses",
+    "course_desc": "A hands-on, industry-focused bootcamp designed to help engineers build production-ready Agentic AI systems using modern frameworks, multi-agent architectures, and enterprise integration patterns.",
+    "course_details": "Agentic AI Engineering Bootcamp is a intensive program designed to help developers build real-world autonomous AI systems. The course focuses on agentic architectures, multi-agent workflows, enterprise integrations, and production-ready AI applications using modern frameworks like LangChain, LangGraph, and AutoGen. Through hands-on labs and industry-driven projects, participants will learn to design intelligent AI agents, automate workflows, and develop scalable AI copilots, making them ready for high-demand roles in the evolving AI industry. Course Description Trainer: Amit Kulkarni. Schedule Course Duration: 50+ Hours - 5 Weeks (Mon-Fri) Time: 9:00 PM to 11:00 PM Date: Mon, 31-Aug-2026 To Wen, 07-Oct-2026 Target Audience AI Engineers and ML Engineers transitioning to agentic systems Generative AI Developers with RAG/LLM experience Software Developers building AI-powered products AI Product Engineers moving into autonomous workflow design Technologies Covered Orchestration Frameworks LangChain, LangGraph CrewAI, AutoGen (v0.4) OpenAI SDK, Anthropic SDK LlamaIndex (for knowledge systems) Evaluation and Observability LangSmith RAGAS Arize / Helicone (overview) Backend FastAPI, Python asyncio REST APIs, WebSockets, SSE Frontend Streamlit (rapid prototyping) React (chat UI component) Infrastructure Docker basics Environment and secret management Course Outcomes Students will be able to: Design and build autonomous AI agents from scratch Architect stateful multi-agent workflows using LangGraph, CrewAI, and AutoGen Implement agentic RAG systems with dynamic retrieval and self-correction Integrate agents with enterprise tools (Slack, Gmail, CRM, internal APIs) Evaluate agents using trajectory evals, LLM-as-judge, and task success metrics Monitor and trace production agent runs with observability tooling Manage token costs and optimize agentic loops for production scale Secure AI systems against prompt injection and data leakage Build full-stack AI applications with streaming UIs and human-in-the-loop workflows Ship production-ready AI products with feedback loops and iterative improvement Career Opportunities Agentic AI Engineer LLM / AI Systems Engineer AI Solutions Architect Generative AI Developer AI Automation Engineer Enterprise AI Developer AI Product Engineer AI Reliability Engineer",
+    "course_duration_hrs": 5,
+    "course_prerequisites": [
+        "Strong Python (async/await, decorators, OOP)",
+        "REST APIs and FastAPI or Flask basics",
+        "Git, GitHub, JSON",
+        "Machine Learning and Deep Learning fundamentals",
+        "Transformers and LLMs",
+        "Prompt Engineering",
+        "Embeddings and Vector Databases",
+        "MCP (Model Context Protocol) basics"
+    ],
+    "course_outcomes": [],
+    "course_active": true,
+    "course_featured": true
+}
+
+Note: API duration unit is weeks, not hours.

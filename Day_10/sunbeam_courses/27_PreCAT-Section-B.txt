@@ -1,0 +1,26 @@
+{
+    "id": "6a38d07ee7dc3fbf863cd6a2",
+    "course_name": "PreCAT-Section-B",
+    "category_name": "Entrance Preparatory Courses",
+    "course_desc": "Section B Preparation Course is a comprehensive program designed to build strong fundamentals in C Programming, Data Structures,Object-Oriented Concepts, Operating Systems,Networking,Big Data and Artificial Intelligence. The course focuses on concept clarity,problem-solving skills,and exam-oriented preparation, helping students confidently tackle technical questions in competitive exams like C-CAT",
+    "course_details": "The Section B Preparation Course is a structured and intensive program aimed at equipping students with strong foundations in core computer science subjects required for competitive exams and technical careers. The course begins with C Programming, covering fundamentals such as data types, control structures, functions, pointers, arrays, strings, memory management, structures, unions, and file handling. Emphasis is placed on developing strong programming logic and problem-solving ability. It then progresses to Data Structures and Algorithms, where students learn essential concepts like time complexity, sorting and searching techniques, and important data structures including stacks, queues, linked lists, trees, and graphs. This section strengthens analytical thinking and coding efficiency. The program also includes Object-Oriented Programming concepts, focusing on principles such as classes, objects, inheritance, polymorphism, abstraction, and templates, enabling students to understand modern programming paradigms. In addition, students gain knowledge of Operating Systems, including process management, memory management, scheduling algorithms, and file systems, which are crucial for understanding how software interacts with hardware. The course further covers Data Communication and Networking, introducing networking fundamentals, OSI model, TCP/IP protocols, IP addressing, and network devices. To align with current industry trends, the syllabus includes Basics of Big Data, covering concepts like data processing, RDBMS vs NoSQL, ETL processes, and frameworks such as Hadoop and Spark. Finally, an introduction to Artificial Intelligence provides insights into AI concepts, machine learning basics, neural networks, and real-world applications. Overall, this course is designed to provide: Strong conceptual understanding Practical problem-solving skills Exam-focused preparation strategy making it ideal for students aiming to excel in C-CAT and other technical entrance exams.",
+    "course_duration_hrs": 100,
+    "course_prerequisites": [
+        "Computer Fundamentals ... Students who are eligible for Full-time PGCP Courses offered by CDAC(e.g., B.E., B.Tech, MCA, M.Sc. Computer Science graduates)"
+    ],
+    "course_outcomes": [
+        "All C-CAT entrance exam topics of Section B",
+        "frequently asked topics",
+        "Learn shortcut",
+        "tricks to improve speed + accuracy to solve more questions in less time",
+        "a structured approach to crack complex problems easily",
+        "C-CAT level questions & mock tests",
+        "actual exam pattern and difficulty level",
+        "fundamentals in C Programming & Data Structures",
+        "Understand Operating Systems, Networking & OOP concepts",
+        "being an fresher how to prepare for both exam + industry technical interviews",
+        "latest technology trends"
+    ],
+    "course_active": true,
+    "course_featured": true
+}

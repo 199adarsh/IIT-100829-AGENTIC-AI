@@ -1,0 +1,24 @@
+{
+    "id": "69dd18fc63f6f78345d0f1f4",
+    "course_name": "MERN Internship",
+    "category_name": "Internship Programs",
+    "course_desc": "Internship program building web applications with Node.js, Express REST services, jQuery, and advanced SQL at Hinjawadi and Karad campuses.",
+    "course_details": "A hands-on internship developing web applications using Node.js and the REST architecture. Students learn Node.js, Express REST services, jQuery, and advanced SQL through real project work. Available in 1-month, 2-month, and 6-month durations at Hinjawadi and Karad campuses.",
+    "course_duration_hrs": 1,
+    "course_prerequisites": [
+        "HTML, JavaScript, CSS, and basic SQL knowledge"
+    ],
+    "course_outcomes": [
+        "Project-based learning",
+        "REST API development",
+        "Completion certificate and Project Evaluation Report",
+        "Expert mentorship",
+        "Node.js Developer",
+        "Backend Web Developer",
+        "Full-Stack Developer (entry level)"
+    ],
+    "course_active": true,
+    "course_featured": false
+}
+
+Note: API duration unit is months, not hours.

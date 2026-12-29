@@ -1,0 +1,26 @@
+{
+    "id": "6a0abd76e8db6d68c75f2ca2",
+    "course_name": "PreCAT-Aptitude(Section A)",
+    "category_name": "Entrance Preparatory Courses",
+    "course_desc": "A 28-hour intensive Pre-CAT Aptitude Batch designed to build strong fundamentals in Quantitative Aptitude, Reasoning, English, and Computer Concepts—helping students boost problem-solving speed and accuracy for competitive exams.",
+    "course_details": "This 28-hour Pre-CAT Aptitude Batch is a structured and result-oriented training program aimed at preparing students for entrance exams and placement tests. The course covers all major aptitude sections including Quantitative Aptitude, Logical Reasoning, English, and Computer Fundamentals. Students will learn key concepts such as percentages, profit & loss, time & work, probability, puzzles, coding-decoding, reading comprehension, grammar, and programming basics. The program focuses on concept clarity, shortcut techniques, and real exam-level practice questions. With a blend of theory, problem-solving sessions, and practice tests, this batch ensures students develop speed, accuracy, and confidence required to excel in competitive exams like C-DAC, placements, and other aptitude-based assessments.",
+    "course_duration_hrs": 28,
+    "course_prerequisites": [
+        "Students who are eligible for Full-time PGCP Courses offered by CDAC(e.g., B.E., B.Tech, MCA, M.Sc. Computer Science graduates)"
+    ],
+    "course_outcomes": [
+        "All C-CAT entrance exam topics of Section -A - Aptitude",
+        "frequently asked topics",
+        "Learn shortcut",
+        "techniques & smart tricks for Quantitative Aptitude",
+        "tricks to improve speed + accuracy to solve more questions in less time",
+        "reasoning, puzzles, and analytical thinking",
+        "a structured approach to crack complex problems easily",
+        "C-CAT level questions & mock tests",
+        "actual exam pattern and difficulty level",
+        "vocabulary, grammar & comprehension skills",
+        "being an fresher how to prepare for exam"
+    ],
+    "course_active": true,
+    "course_featured": true
+}

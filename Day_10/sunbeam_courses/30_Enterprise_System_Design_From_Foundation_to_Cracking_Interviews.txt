@@ -1,0 +1,39 @@
+{
+    "id": "6a97e28d1f9307d9ef6d6246",
+    "course_name": "Enterprise System Design: From Foundation to Cracking Interviews",
+    "category_name": "SunBeam Certified Courses",
+    "course_desc": "",
+    "course_details": "Trainer: Amit Kulkarni. Start Date : 27 Jan 2027 To 23 March 2027 This 80-Hour Live Interactive Masterclass bridges the gap between theoretical knowledge and real world large-scale system engineering. Designed for both high-potential beginners and senior software engineers, the course transforms developers into system architects who can design, scale, operate, and defend enterprise-grade architectures serving millions of concurrent users — including the new generation of AI/LLM-powered systems that modern interviews increasingly demand.The curriculum is aligned with expectations at FAANG (Meta, Apple, Amazon, Netflix, Google), Tier-1 Product Companies (Uber, Stripe, Airbnb, Snowflake, OpenAI, Anthropic) , and Global Unicorns. Target Audience Persona Current Experience Early-Career Early-Career 0 – 2 Years Fast-track transition to SDE-2. Master core distributed system Engineers / SDE- fundamentals, Low-Level Design (LLD), object-oriented modeling and clear technical communication in system design rounds. Mid to Senior Crack Senior/Staff SDE interviews.Master High-Level Design Engineers / SDE-2 3 – 7 Years (HLD) trade-off analysis, multi-region architectures,concurrency, & SDE-3 scalability, fault tolerance, and data consistency. Tech Leads & Lead architectural decision-making, modernize legacy monoliths Engineering 7+ Years to resilient microservices, evaluate cost-latency Managers trade-offs, and conduct architectural design reviews. Backend & Full- Any Level up from writing business logic to designing reliable, Stack Developers fault-tolerant, high-throughput distributed backends. ML / AI Engineers Any Learn to design production-grade AI systems — RAG pipelines, inference platforms, and LLM applications at scale the fastest growing category of system design interviews",
+    "course_duration_hrs": 80,
+    "course_prerequisites": [
+        "Working proficiency in at least one programming language (Java, Go, Python, C++, C#, or TypeScript) — you should be able to implement classes, interfaces, and basic multi-threaded code.",
+        "Solid understanding of core data structures (arrays, hash maps, trees, heaps, graphs) and Big-O complexity analysis",
+        "Basic familiarity with relational databases: writing SQL queries, understanding primary keys, indexes, and joins",
+        "Understanding of client–server architecture and the HTTP request/response life cycle",
+        "Helpful but not required (will be covered from first principles):",
+        "Prior exposure to any cloud platform (AWS / GCP / Azure).",
+        "Experience with Docker or any message queue (Kafka, RabbitMQ, SQS).",
+        "Familiarity with Git and GitHub for submitting weekly assignments.",
+        "Any prior exposure to LLM APIs (OpenAI / Anthropic / open-source models) for module. the AI systems",
+        "Not required:",
+        "No prior system design or architecture experience is assumed.",
+        "No DevOps or Kubernetes background needed — operational concepts are taught within the course"
+    ],
+    "course_outcomes": [
+        "By the end of this 80-hour masterclass, students will be able to:",
+        "1. Master the System Design Interview Framework: Confidently structure any 45–60 minute system design interview — requirements clarification, back-of-the-envelope calculations, API design, high-level architecture, deep dives, and trade-off defense",
+        "2. Design Production-Grade APIs: Apply REST/gRPC/GraphQL API design best practices — versioning, pagination, idempotency, error contracts, and schema evolution.",
+        "3. Design Resilient Distributed Systems: Architect systems with zero single point of failure (SPOF), high availability (99.99%+), sub-second latencies, and horizontal scalability",
+        "4. Master Low-Level Design (LLD) & Clean Architecture: Apply SOLID principles, Gang of Four (GoF) design patterns, clean code, and concurrency primitives to real-world codebases.",
+        "5. Choose the Right Database & Storage Paradigm: Select and justify SQL vs NoSQL, Key-Value, Document, Columnar, Time-Series, Graph, and Vector databases based on access patterns, read/write ratios, and consistency requirements.",
+        "6. Solve Complex Concurrency & Consistency Challenges: Master distributed locking, two-phase commit (2PC), Saga patterns, idempotency, event sourcing, and CQRS.",
+        "7. Apply Specialized Building Blocks: Use unique ID generation (Snowflake), probabilistic data structures (Bloom filters, HyperLogLog, Count-Min Sketch), tries, and spatial indexes to solve classic interview sub-problems",
+        "8. Defend Architecture Trade-offs: Articulate trade-offs like CAP/PACELC, latency vs consistency, throughput vs cost, and push vs pull data model",
+        "9. Ship & Operate Systems Safely: Design deployment pipelines with blue-green and canary releases, feature flags, chaos engineering practices, and cloud cost optimization.",
+        "10. Lead Real-World Incident Management & Observability: Design observability stacks with OpenTelemetry, Prometheus, Grafana, structured logging, and distributed tracing; define SLOs, SLIs, and error budgets",
+        "11. Design AI/LLM-Era Systems: Architect RAG pipelines, vector search platforms, GPU inference serving layers, semantic caches, and end-to-end LLM applications — and answer \"Design ChatGPT\" style interview questions.",
+        "12. Interview & Career Readiness: Perform at the level expected in SDE-2, SDE-3, and Staff Engineer system design rounds at top product companies, with a published architecture portfolio to back it up"
+    ],
+    "course_active": true,
+    "course_featured": true
+}

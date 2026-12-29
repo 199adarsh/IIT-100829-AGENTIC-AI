@@ -1,0 +1,24 @@
+{
+    "id": "69dd18fc63f6f78345d0f1c5",
+    "course_name": "C++(Offer till 26 Jan 2027)",
+    "category_name": "SunBeam Certified Courses",
+    "course_desc": "A 60-hour course on classic C++ teaching OOP concepts, STL, Advanced features and C++ Internals. Check out the offers below.",
+    "course_details": "A comprehensive C++ training program targeting students, fresher graduates, and working professionals seeking to advance their programming capabilities. The course builds on C programming knowledge to cover all major C++ features including object-oriented programming, templates, STL, exception handling, operator overloading, and file I/O. Who should join this Course? Aspiring Game Developers Modern Embedded Systems Developers Systems & Application Programmers Developers Building High-Performance Applications C Developers Moving to C++ Students and Fresh Graduates Technical Interview Candidates 🎉Offer: ₹. 8484 ₹7575/- (Valid till 26 Jan 2027)",
+    "course_duration_hrs": 60,
+    "course_prerequisites": [
+        "C Programming knowledge required"
+    ],
+    "course_outcomes": [
+        "Core & Advanced C++ programming",
+        "Object-Oriented Design & Programming (OOD & OOP)",
+        "C++ Under the Hood",
+        "Memory Management",
+        "Exception Handling",
+        "STL Containers & Algorithms",
+        "File Handling",
+        "Operator Overloading",
+        "Standard C++ Practices"
+    ],
+    "course_active": true,
+    "course_featured": true
+}

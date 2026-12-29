@@ -1,0 +1,26 @@
+{
+    "id": "69dd18fc63f6f78345d0f1f1",
+    "course_name": "Generative AI Internship",
+    "category_name": "Internship Programs",
+    "course_desc": "Hands-on internship creating intelligent LLM applications using Python, LangChain, Ollama, and Streamlit at Sunbeam Hinjawadi campus.",
+    "course_details": "A project-based internship program focused on building intelligent applications with Large Language Models. Students work on real mini projects using advanced Python, LLM models, Ollama, LangChain, and Streamlit. Available in 1-month, 2-month, and 6-month durations. Features Zoom-based evaluations and a Project Evaluation Report shared with colleges.",
+    "course_duration_hrs": 1,
+    "course_prerequisites": [
+        "Python and Database knowledge"
+    ],
+    "course_outcomes": [
+        "Hands-on LLM application development",
+        "Multiple duration options",
+        "Project Evaluation Report for colleges",
+        "Expert mentorship",
+        "Completion certificate",
+        "Location: Hinjawadi, Pune",
+        "Generative AI Developer",
+        "LLM Application Developer",
+        "AI Engineer"
+    ],
+    "course_active": true,
+    "course_featured": true
+}
+
+Note: API duration unit is months, not hours.

@@ -1,0 +1,19 @@
+{
+    "id": "69f08f4cff50429bb234053e",
+    "course_name": "Post Graduate Certificate Programme in Mobile Computing (PGCP-MC)",
+    "category_name": "Post Graduate Diploma Programmes",
+    "course_desc": "The Postgraduate Certificate Programme in Mobile Computing (PGCP-MC) targets electronics, computer science or IT engineers who wish to enter the field of mobile computing.",
+    "course_details": "The Post-Graduate Certificate Programme in Mobile Computing (PGCP-MC) is targeted towards electronics/computer sciences/IT engineers who wish to venture into the domain of mobile computing. The course aims to groom the students to enable them to work on current technology scenarios as well as prepare them to keep pace with the changing face of technology and requirements of an exponentially growing mobile industry. The entire course syllabus, courseware, teaching methodology and the course delivery have been derived from the rich research and development background of C-DAC.",
+    "course_duration_hrs": 1200,
+    "course_prerequisites": [
+        "CDAC Common Admmission Test"
+    ],
+    "course_outcomes": [
+        "After completing the course students will be able to acquire the following skills: Design and build advanced native apps on Android and iOS platforms Work with cross-functional teams to define, design, and ship new features Unit-test code for robustness, including edge cases, usability, and general reliability. Identify and correct bottlenecks and fix bugs to maximize development efficiency, continuously discover, evaluate, and implement new technologies.",
+        "Designing and building hybrid mobile apps using React Native, HTML5, CSS and JavaScript web standards.",
+        "Analyze and explain the behavior of programs associated with the fundamental program, create, design, and implement a class based on the characteristics and behaviors of objects. Design and implement components such as: Session, Entity, EJB. Understanding the multi-tier architecture of web-based enterprise applications using Enterprise JavaBeans. Integrating Servlets, JSP with EJB and Database in J2EE application. Understanding Deployment Descriptors and Enterprise Application Deployment.",
+        "How to think creatively, analytically, and abstractly about computational problems."
+    ],
+    "course_active": true,
+    "course_featured": true
+}

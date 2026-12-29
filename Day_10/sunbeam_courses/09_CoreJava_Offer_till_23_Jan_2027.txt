@@ -1,0 +1,25 @@
+{
+    "id": "69dd18fc63f6f78345d0f1bc",
+    "course_name": "CoreJava(Offer till 23 Jan 2027)",
+    "category_name": "SunBeam Certified Courses",
+    "course_desc": "The Core Java program is designed for students, fresher graduates and working professionals who are seeking to strengthen their Java programming expertise. The course covers Java fundamentals from basics to advanced topics including object-oriented programming, exception handling, functional programming, generics, collections framework, multithreading, file I/O, and reflection.",
+    "course_details": "An in-depth Core Java training program welcoming students, fresher graduates, and working professionals seeking to strengthen their Java programming expertise. The course covers Java fundamentals through advanced topics including object-oriented programming, exception handling, functional programming, generics, collections framework, multithreading, file I/O, and reflection. Recorded videos accessible for continued learning. Who should join this Course? Beginners and students Fresh Graduates Technical Interview Candidates Aspiring Backend Developers QA & Automation Testers Android App Developers Working professionals who wants to learn Java 🎉Offer: ₹. 8900 ₹7777/- (Valid till 23 Jan 2027)",
+    "course_duration_hrs": 80,
+    "course_prerequisites": [
+        "Foundational understanding of object-oriented programming principles including classes, objects, overloading, constructors, inheritance, and virtual functions"
+    ],
+    "course_outcomes": [
+        "Object Oriented Concepts using Java",
+        "Exception Handling",
+        "Generics",
+        "Collection Framework",
+        "Java 8 Features",
+        "Functional Programming",
+        "Stream API 8. File IO",
+        "Multithreading",
+        "Reflection and Annotation",
+        "Basis of Java required for Android, Spring, and Enterprise Java"
+    ],
+    "course_active": true,
+    "course_featured": true
+}

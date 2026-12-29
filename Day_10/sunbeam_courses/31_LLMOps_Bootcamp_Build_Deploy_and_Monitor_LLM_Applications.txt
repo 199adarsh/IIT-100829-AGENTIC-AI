@@ -1,0 +1,37 @@
+{
+    "id": "6ad939f43033ed9b494f6a05",
+    "course_name": "LLMOps Bootcamp: Build, Deploy and Monitor LLM Applications",
+    "category_name": "SunBeam Certified Courses",
+    "course_desc": "Building an LLM demo is easy. Running it reliably in production is hard. This bootcamp teaches the engineering practices that take an LLM application from a notebook to a monitored, automated, scalable production system. You will work on one RAG application throughout the course. You will containerize it, evaluate it, serve it, deploy it on Kubernetes, provision its infrastructure with Terraform,",
+    "course_details": "Trainer: Amit Kulkarni . Start Date : 23 November 2026 to 6 January 2027 Course Duration: 60+ Hours - 6 Weeks (Mon-Fri) Time: 9:00 PM to 11:00 PM Recordings available till 23-April-2027 Fees & Offers Fees: Rs 16,999/- Offers: Early Bird offer Rs. 14,999- till 16-Nov-2026 Group of 5 students Rs. 14,222/ each till 16-Nov 2026 Who Should Join This Course DevOps and cloud engineers moving into AI and LLM infrastructure ML and AI engineers who can build models and apps but need production deployment skills Backend and full-stack developers adding LLM features to their products Software engineers and tech leads responsible for running AI systems reliably Platform and SRE engineers who will support LLM workloads Final-year students and early-career professionals with Python and Linux basics who want an AI infrastructure career Who Should Join This Course DevOps and cloud engineers moving into AI and LLM infrastructure ML and AI engineers who can build models and apps but need production deployment skills Backend and full-stack developers adding LLM features to their products Software engineers and tech leads responsible for running AI systems reliably Platform and SRE engineers who will support LLM workloads Final-year students and early-career professionals with Python and Linux basics who want an AI infrastructure career Who This Course Is Not For Complete beginners to programming or Linux Learners looking for model-building theory or deep research topics (this course focuses on deploying and operating LLM systems Tools and Technologies Covered Version control ========= Git, GitHub Containers ========= Docker, Docker Compose, Trivy Orchestration ========= Kubernetes (kind), Helm Model serving ========= vLLM, KServe Gateway ========== LiteLLM Experiment tracking ====== MLflow Fine-tuning ========== Hugging Face PEFT, TRL Vector database ========= Qdrant Evaluation ========= DeepEval Infrastructure as Code ==== Terraform CI/CD ========== Jenkins Observability ========== Langfuse, Prometheus, Grafana Guardrails ========== Guardrails AI What You Will Walk Away WithA complete, deployable LLM application repository Working Dockerfiles, Helm charts, Terraform modules and Jenkins pipelines An evaluation suite and release gate you can reuse in your own projectsA production-readiness checklist for future LLM projects A portfolio project you can show to employers or clients",
+    "course_duration_hrs": 60,
+    "course_prerequisites": [
+        "Basic knowledge of Python (functions, packages, basic APIs)",
+        "Basic Linux command line skills (files, processes, permissions, shell scripts)",
+        "Basic familiarity with LLM APIs (for example, calling a chat-completion endpoint)",
+        "Basic understanding of Git (clone, commit, push)",
+        "No prior knowledge of Docker, Kubernetes, Terraform or Jenkins is required. They are taught from scratch."
+    ],
+    "course_outcomes": [
+        "By the end of this course, you will be able to:",
+        "1. Explain the LLM application lifecycle and how LLMOps differs from traditional MLOps and DevOps.",
+        "2. Version prompts and configuration in Git, and manage changes through pull requests.",
+        "3. Containerize LLM applications with Docker, secure and optimize images, and run multi-service stacks with Docker Compose.",
+        "4. Route, cache and budget LLM calls through a LiteLLM gateway with fallback.",
+        "5. Track experiments and register models with MLflow.",
+        "6. Fine-tune open models with LoRA/QLoRA using PEFT and TRL, and manage adapters and checkpoints",
+        "7. Serve open models with vLLM and tune inference with quantization, batching and load testing.",
+        "8. Run a RAG application as a production workload with Qdrant.",
+        "9. Build automated evaluation suites with DeepEval, including golden datasets, LLM-as-judge checks, regression tests and release gates",
+        "10. Deploy and operate applications on Kubernetes, including config, secrets, storage, probes, resource limits, autoscaling and GPU scheduling.",
+        "11. Package full stacks with Helm.",
+        "12. Serve LLMs at scale with KServe, using canary rollouts and autoscaling.",
+        "13. Provision repeatable infrastructure for dev, staging and production with Terraform.",
+        "14. Build Jenkins CI/CD pipelines that lint, test, scan, build, evaluate, deploy and roll back automatically.",
+        "15. Trace LLM requests with Langfuse, build Prometheus and Grafana dashboards, and set up alerts, drift monitoring and audit trails.",
+        "16. Secure LLM applications against prompt injection and data leakage using Guardrails AI and the OWASP LLM Top 10.",
+        "17. Deliver and present a production-ready LLM system with a readiness checklist."
+    ],
+    "course_active": true,
+    "course_featured": true
+}
