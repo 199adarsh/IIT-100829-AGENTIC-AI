@@ -1,0 +1,4 @@
+Sunbeam Institute of Information Technology (Sunbeam Infotech) was founded in 1998.
+It operates training centers in Pune (Hinjewadi and Market Yard) and Karad, Maharashtra.
+Sunbeam offers CDAC PG-DAC, PG-DMC, and specialized Industrial Training programs in Generative AI, Python, MERN Stack, and Cloud Computing.
+The 10-day Generative AI internship covers Python modules, virtual environments, REST APIs, Streamlit, Ollama, Prompt Engineering, LangChain v1, AI Agents with tools, and RAG with ChromaDB.
