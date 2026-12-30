@@ -1,38 +1,91 @@
-import os 
+import os
 from dotenv import load_dotenv
 from langchain_docling.loader import DoclingLoader
 from langchain_docling.loader import ExportType
 from langchain_ollama import OllamaEmbeddings
 from langchain_ollama import ChatOllama
 from pathlib import Path
+from langchain.tools import tool
+from datetime import datetime
+from langchain.agents import create_agent
 import chromadb
 
-folder_path = r"D:\PROJECTS\agentic_ai\Day_10\sunbeam_courses"
-folder = Path(folder_path)
-files = [str(file) for file in folder.glob("*.txt")]
 
-loader = DoclingLoader(file_path=files, export_type=ExportType.MARKDOWN)
-docs = loader.load()
-# print(len(docs))
-
-courses_text = [doc.page_content for doc in docs]
-courses_metadata = [doc.metadata for doc in docs]
-courses_id = [f"C{i}" for i in range(1, 32)]
-
-#for c in range(31):print(f"{courses_id[c]} | {courses_metadata[c]}\n\n")
-
-embedding_model = OllamaEmbeddings(model="qwen3-embedding:0.6b")
-chat_model = ChatOllama( model="huihui_ai/qwen3.5-abliterated:4b", temperature=0, reasoning=False,)
-
-document_vectors = embedding_model.embed_documents(courses_text)
-
-VECTDB_PATH = r"D:\PROJECTS\agentic_ai\Day_10\sunbeam_courses"
+VECTDB_PATH = r"D:\PROJECTS\agentic_ai\Day_10\sunbeam_courses\chromadb"
 db = chromadb.PersistentClient(VECTDB_PATH)
 
 VECT_COLLECTION = "courses"
 
 COURSE_DB = db.get_or_create_collection(VECT_COLLECTION)
-COURSE_DB.add(ids=courses_id, metadatas=courses_metadata, embeddings=document_vectors ,  documents=courses_text)
+
+
+@tool
+def get_datetime() -> str:
+    "Returns the current system date and time in YYYY-MM-DD HH:MM:SS format"
+    print("get_datetime() called")
+    return datetime.now().strftime("%Y-%m-%d %H:%M:%S")
+
+
+tools = [get_datetime]
+
+
+folder_path = r"D:\PROJECTS\agentic_ai\Day_10\sunbeam_courses"
+folder = Path(folder_path)
+
+files = [str(file) for file in folder.glob("*.txt")]
+
+loader = DoclingLoader(
+    file_path=files,
+    export_type=ExportType.MARKDOWN
+)
+
+docs = loader.load()
+
+courses_text = [doc.page_content for doc in docs]
+courses_metadata = [doc.metadata for doc in docs]
+courses_id = [f"C{i}" for i in range(1, 32)]
+
+
+embedding_model = OllamaEmbeddings(
+    model="qwen3-embedding:0.6b"
+)
+
+chat_model = ChatOllama(
+    model="huihui_ai/qwen3.5-abliterated:9b",
+    temperature=0,
+    reasoning=False,
+)
+
+
+if COURSE_DB.count() == 0:
+    document_vectors = embedding_model.embed_documents(courses_text)
+
+    COURSE_DB.add(
+        ids=courses_id,
+        metadatas=courses_metadata,
+        embeddings=document_vectors,
+        documents=courses_text
+    )
+
+    print("Documents embedded and stored.")
+
+else:
+    print("Documents already embedded.")
+
+
+aiAgent = create_agent(
+    model=chat_model,
+    tools=tools,
+    system_prompt="""
+    You are Sunbeam, a course assistant.
+    For questions about today, current time, or whether a course
+    is running, call get_datetime before answering.
+    Never guess the current date.
+    Use only the retrieved context for course details.
+    Keep answers short.
+    """
+)
+
 
 while True:
     question = input("Ask a question : ")
@@ -41,60 +94,39 @@ while True:
         break
 
     embedded_question = embedding_model.embed_query(question)
-    retrived_results = COURSE_DB.query(embedded_question, n_results=5)
 
-    """
-    for i in range(len(retrived_results["ids"][0])):
-        print(f"Rank: {i+1}")
-        print("ID: ", retrived_results["ids"][0][i])
-        print("Metadata: ", retrived_results["metadatas"][0][i])
-        print("\nCourse: ", retrived_results["documents"][0][i])
-    """
+    retrived_results = COURSE_DB.query(
+        embedded_question,
+        n_results=3
+    )
 
     prompt = f"""
-        You are a precise Sunbeam Courses Assistant.
+        Answer the question using only the context below.
 
         Rules:
-        - Answer ONLY the specific question asked.
-        - Use ONLY the provided context.
-        - Never invent or assume information.
-        - Do not summarize the entire course.
-        - Do not include related but unrequested information.
-        - Extract only the requested value.
-        - If the user asks for one field, return that field.
-        - If the user asks for full details, return all available fields.
-        - If the requested information is missing, say:
-        "Requested information is not available."
-        - If the course is not found, say:
-        "No matching course found."
+        - Return only the requested information.
+        - Ignore unrelated courses.
+        - Never mix details from different courses.
+        - Never assume admissions are open without evidence.
+        - Use get_datetime for time-sensitive questions.
+        - If information is missing, say:
+          "Requested information is not available."
+        - Use plain text and short bullet points.
+        - No Markdown, introductions, or conclusions.
 
-        Output rules:
+        Output format:
         - Plain text only.
-        - Keep answers as short as possible.
-        - Do not use Markdown.
-        - Do not use numbered lists unless required.
-        - Do not add introductions or conclusions.
+        - No Markdown, bold, tables, or emojis.
+        - No greetings, introductions, or conclusions.
+        - Use "- " for bullet points.
+        - Maximum 80 characters per line.
+        - Maximum 3 sentences per paragraph.
+        - Separate paragraphs with one blank line.
+        - Use "Label: Value" for course details.
+        - Use DD-MMM-YYYY for dates.
         - Do not repeat the question.
-
-        Examples:
-
-        Question: Who is the lecturer of Course A?
-        Answer: Amit Kulkarni
-
-        Question: What is the duration of Course A?
-        Answer: 50 hours
-
-        Question: What are the prerequisites for Course A?
-        Answer: Basic Python knowledge.
-
-        Question: What is the fee of Course A?
-        Answer: Requested information is not available.
-
-        Question: Is Course A active?
-        Answer: Yes
-
-        Question: Give full details of Course A.
-        Answer: Return all available course fields.
+        - Do not show reasoning or tool calls.
+        - Return only the final answer.
 
         Context:
         {retrived_results}
@@ -105,9 +137,13 @@ while True:
         Answer:
     """
 
-    print("\nAnswer: \n", end="")
+    print(f"\nAnswer:\n")
 
-    for chunk in chat_model.stream(prompt):
-        print(chunk.content, end="", flush=True)
+    for chunk, metadata in aiAgent.stream(
+        {"messages": [("user", prompt)]},
+        stream_mode="messages"
+    ):
+        if chunk.content:
+            print(chunk.content, end="", flush=True)
 
-    print("\n","_"*20)
+    print("\n" + "_" * 20)
