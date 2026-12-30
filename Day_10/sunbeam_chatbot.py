@@ -4,12 +4,13 @@ from langchain_docling.loader import DoclingLoader
 from langchain_docling.loader import ExportType
 from langchain_ollama import OllamaEmbeddings
 from langchain_ollama import ChatOllama
+from langchain.chat_models import init_chat_model
 from pathlib import Path
 from langchain.tools import tool
 from datetime import datetime
 from langchain.agents import create_agent
 import chromadb
-
+load_dotenv()
 
 VECTDB_PATH = r"D:\PROJECTS\agentic_ai\Day_10\sunbeam_courses\chromadb"
 db = chromadb.PersistentClient(VECTDB_PATH)
@@ -21,8 +22,8 @@ COURSE_DB = db.get_or_create_collection(VECT_COLLECTION)
 
 @tool
 def get_datetime() -> str:
-    "Returns the current system date and time in YYYY-MM-DD HH:MM:SS format"
-    print("get_datetime() called")
+    """Returns the current system date and time."""
+    print("[DateTime Tool Called]")
     return datetime.now().strftime("%Y-%m-%d %H:%M:%S")
 
 
@@ -50,12 +51,17 @@ embedding_model = OllamaEmbeddings(
     model="qwen3-embedding:0.6b"
 )
 
-chat_model = ChatOllama(
-    model="huihui_ai/qwen3.5-abliterated:9b",
-    temperature=0,
-    reasoning=False,
-)
+# chat_model = ChatOllama(
+#     model="huihui_ai/qwen3.5-abliterated:9b",
+#     temperature=0,
+#     reasoning=False,
+# )
 
+
+chat_model = init_chat_model(
+    model="groq:qwen/qwen3.8-27b",
+    api_key =os.getenv("GROQ_API_KEY") 
+)
 
 if COURSE_DB.count() == 0:
     document_vectors = embedding_model.embed_documents(courses_text)
@@ -67,24 +73,31 @@ if COURSE_DB.count() == 0:
         documents=courses_text
     )
 
-    print("Documents embedded and stored.")
+    print("Documents embedded and stored.\n")
 
 else:
-    print("Documents already embedded.")
+    print("Documents already embedded.\n")
 
 
 aiAgent = create_agent(
     model=chat_model,
     tools=tools,
     system_prompt="""
-    You are Sunbeam, a course assistant.
-    For questions about today, current time, or whether a course
-    is running, call get_datetime before answering.
-    Never guess the current date.
-    Use only the retrieved context for course details.
-    Keep answers short.
-    """
-)
+        You are Sunbeam, a course assistant.
+        For questions about today, current time, or whether a course
+        is running, call get_datetime before answering.
+        Never guess the current date.
+        Rules:
+        - Call get_datetime for time-sensitive questions.
+        - Never guess the current date or time.
+        - Use tool results only as internal reference.
+        - Never expose raw tool outputs.
+        - Never mention tool names or internal operations.
+        - Use only retrieved context for course details.
+        - Return only the final answer.
+        - Keep answers short.
+        """
+    )
 
 
 while True:
@@ -125,8 +138,11 @@ while True:
         - Use "Label: Value" for course details.
         - Use DD-MMM-YYYY for dates.
         - Do not repeat the question.
-        - Do not show reasoning or tool calls.
+        - Do not show reasoning or tool calls and internal tool call prints.
         - Return only the final answer.
+        
+        Tools : 
+        {tools}
 
         Context:
         {retrived_results}
@@ -137,13 +153,13 @@ while True:
         Answer:
     """
 
-    print(f"\nAnswer:\n")
+    print("\nAnswer:\n")
 
     for chunk, metadata in aiAgent.stream(
         {"messages": [("user", prompt)]},
         stream_mode="messages"
     ):
-        if chunk.content:
+        if metadata.get("langgraph_node") == "model" and chunk.content and not chunk.tool_call_chunks:
             print(chunk.content, end="", flush=True)
 
-    print("\n" + "_" * 20)
+    print("\n" + "_" * 30, "\n")
