@@ -12,6 +12,9 @@ __pycache__/
 *.so
 
 .vscode
+Sunbeam-AgenticRag-Chatbot
+./Sunbeam-AgenticRag-Chatbot
+/Sunbeam-AgenticRag-Chatbot
 
 # Distribution / packaging
 .Python
